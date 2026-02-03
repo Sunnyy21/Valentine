@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Valentine ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="page1" class="card">
+  <h1>Oyee My Motuuuu ❤️</h1>
+  <p>
+    From my heart to this screen...<br>
+    Will you be my Valentine?
+  </p>
+  <img src="gifs/ask.gif" class="gif">
+
+  <div class="buttons">
+    <button id="yes" onclick="sayYes()">YES ❤️</button>
+    <button id="no" onmouseover="moveNo()">NO 💔</button>
+  </div>
+</div>
+
+<div id="page2" class="card hidden">
+  <h1>Thank you my lovelyy rasmalayiii ❤️</h1>
+  <img src="gifs/thankyou.gif" class="gif">
+</div>
+
+<div id="page3" class="card hidden">
+  <h2>Images pe click kar  💕</h2>
+  <div class="gallery">
+    <img src="images/img1.jpg" onclick="showMessage(0)">
+    <img src="images/img2.jpg" onclick="showMessage(1)">
+    <img src="images/img3.jpg" onclick="showMessage(2)">
+    <img src="images/img4.jpg" onclick="showMessage(3)">
+    <img src="images/img5.jpg" onclick="showMessage(4)">
+  </div>
+</div>
+
+<div id="messageBox" class="card hidden">
+  <p id="messageText"></p>
+  <button onclick="backToImages()">Next</button>
+</div>
+
+<div id="finalPage" class="card hidden">
+  <h1>Byeee My Darlingg ❤️</h1>
+  <img src="gifs/hearts.gif" class="gif">
+</div>
+
+<audio id="song" src="audio/love.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

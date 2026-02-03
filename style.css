@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Card box */
+.card {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 30px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  min-height: 450px;
+  width: 560px;
+}
+
+/* Hide sections */
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  color: #ffffff;
+}
+
+/* GIF styling */
+.gif {
+  width: 200px;
+  margin: 15px 0;
+}
+
+/* Buttons container */
+.buttons {
+  position: relative;
+  margin-top: 20px;
+}
+
+/* Common button style */
+/* Common button style */
+.buttons button {
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease;
+  color: white;
+}
+
+/* YES button – GREEN */
+button#yes {
+  background-color: #2ecc71 !important;
+}
+
+/* NO button – RED */
+button#no {
+  background-color: #e74c3c !important;
+}
+
+
+/* Image gallery */
+.gallery {
+  margin-top: 15px;
+}
+
+.gallery img {
+  width: 130px;
+  height: 125px;
+  margin: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid #ff0000;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+}
+
+/* Message box button */
+#messageBox button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #ff0000;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
